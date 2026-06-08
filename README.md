@@ -92,6 +92,3 @@ flutter build linux
 flutter build windows
 ```
 
-## License
-
-TBD — add a `LICENSE` file before going public if you intend to open-source this project.
