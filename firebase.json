@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "takcurryapp-f18c4",
+          "appId": "1:871902543908:android:79fb88ee0eaf060595d8b1",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "takcurryapp-f18c4",
+          "configurations": {
+            "android": "1:871902543908:android:79fb88ee0eaf060595d8b1"
+          }
+        }
+      }
+    }
+  }
+}

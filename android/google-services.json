@@ -1,0 +1,113 @@
+{
+  "project_info": {
+    "project_number": "871902543908",
+    "project_id": "takcurryapp-f18c4",
+    "storage_bucket": "takcurryapp-f18c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871902543908:android:424425634eb9109095d8b1",
+        "android_client_info": {
+          "package_name": "com.example.takcurry"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "871902543908-uun7eei3ecr91ers3235to9d778a57mp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf5wTlKb8o9iwKE8ZWYUkAirQTNKt3cIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "871902543908-uun7eei3ecr91ers3235to9d778a57mp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871902543908:android:79fb88ee0eaf060595d8b1",
+        "android_client_info": {
+          "package_name": "com.example.takcurry_new"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "871902543908-so1jqd5dpf5jr0lpd0p2vb7uj25a2slf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.takcurry_new",
+            "certificate_hash": "f95948b95c3b3ae7b6db8fff20abe1be6fb907c2"
+          }
+        },
+        {
+          "client_id": "871902543908-uun7eei3ecr91ers3235to9d778a57mp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf5wTlKb8o9iwKE8ZWYUkAirQTNKt3cIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "871902543908-uun7eei3ecr91ers3235to9d778a57mp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871902543908:android:d95dc8190bcb266895d8b1",
+        "android_client_info": {
+          "package_name": "com.takcurry.takcurryapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "871902543908-r3jqcvp4e03daca3l9orsmm18aj6gs3u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.takcurry.takcurryapp",
+            "certificate_hash": "f95948b95c3b3ae7b6db8fff20abe1be6fb907c2"
+          }
+        },
+        {
+          "client_id": "871902543908-uun7eei3ecr91ers3235to9d778a57mp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf5wTlKb8o9iwKE8ZWYUkAirQTNKt3cIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "871902543908-uun7eei3ecr91ers3235to9d778a57mp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

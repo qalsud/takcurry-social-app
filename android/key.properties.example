@@ -1,0 +1,9 @@
+storeFile=upload-keystore.jks
+storePassword=
+keyAli=upload
+keyPassword=
+
+# To use for release builds:
+# 1. Generate a keystore: keytool -genkey -v -keystore upload-keystore.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+# 2. Copy upload-keystore.jks to android/
+# 3. Copy this file to android/key.properties and fill in the passwords
